@@ -1,0 +1,10 @@
+policy,maximum_gi_area_pct,mean_unit_water_cost,gini_coefficient,cost_unit
+WTS,10,2.706,0.348,USD_per_m3
+WTS,25,2.7,0.376,USD_per_m3
+WTS,50,2.69,0.421,USD_per_m3
+WQS,10,2.77,0.328,USD_per_m3
+WQS,25,2.755,0.349,USD_per_m3
+WQS,50,2.73,0.384,USD_per_m3
+WTaS,10,3.05,0.257,USD_per_m3
+WTaS,25,3,0.266,USD_per_m3
+WTaS,50,2.97,0.283,USD_per_m3
