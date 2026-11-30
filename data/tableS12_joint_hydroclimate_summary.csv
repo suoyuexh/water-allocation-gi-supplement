@@ -1,0 +1,7 @@
+metric,policy,minimum_over_25_cells,maximum_over_25_cells,dry_dry_value,wet_wet_value,largest_absolute_interaction_residual,rank_changes,unit
+mean_unit_water_cost,WTS,2.36,3.20,3.20,2.36,0.01,yes,USD_per_m3
+mean_unit_water_cost,WQS,2.37,3.29,3.29,2.37,0.00,yes,USD_per_m3
+mean_unit_water_cost,WTaS,2.35,3.41,3.41,2.35,0.22,yes,USD_per_m3
+gini_coefficient,WTS,0.336,0.549,0.549,0.336,0.012,no,dimensionless
+gini_coefficient,WQS,0.314,0.484,0.484,0.314,0.000,no,dimensionless
+gini_coefficient,WTaS,0.258,0.309,0.309,0.258,0.005,no,dimensionless

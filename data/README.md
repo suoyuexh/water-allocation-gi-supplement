@@ -11,6 +11,7 @@ These CSV files accompany *A Bi-Level Multiagent Model of Water Allocation Polic
 | Table 2 | [table02_water_supply_portfolios.csv](table02_water_supply_portfolios.csv) | Supply fractions from surface water, groundwater, stormwater, and rainwater |
 | Fig. S5 | [figS05_calibration_validation_metrics.csv](figS05_calibration_validation_metrics.csv) | Reported calibration and validation statistics for the seven urban areas |
 | Fig. S6 | [figS06_optimizer_convergence.csv](figS06_optimizer_convergence.csv) | Mean fitness by iteration for the three allocation policies |
+| Table S12 | [tableS12_joint_hydroclimate_summary.csv](tableS12_joint_hydroclimate_summary.csv) | Outcome ranges, dry–dry and wet–wet values, and maximum absolute interaction residuals across the 25 hydroclimatic scenarios |
 | Table S13 | [tableS13_gi_area_sensitivity.csv](tableS13_gi_area_sensitivity.csv) | Cost and Gini coefficient at three limits on constructible GI area |
 | Table S14 | [tableS14_gi_cost_decision_interval.csv](tableS14_gi_cost_decision_interval.csv) | Cost and Gini coefficient at three GI cost multipliers under monthly and three-month decisions |
 
